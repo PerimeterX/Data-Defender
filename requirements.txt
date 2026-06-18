@@ -7,3 +7,4 @@ pandas==1.5.2
 db-dtypes==1.0.4
 pandas_gbq==0.18.1
 pydata-google-auth==1.4.0
+grpcio==1.81.1
